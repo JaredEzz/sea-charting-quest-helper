@@ -87,7 +87,8 @@ final class SeaChartTaskNotes
 		map.put(126, "Riddle answer: Coal");
 		map.put(127, "Riddle answer: Cabbage, onion, and tomato");
 		map.put(128, "Riddle answer: Grimy kwuarm or kwuarm");
-		map.put(129, "Riddle answer: Dwellberries"); map.put(152, "Riddle answer: Black flowers");
+		map.put(129, "Riddle answer: Dwellberries"); 
+		map.put(152, "Riddle answer: Black flowers");
 		map.put(153, "Riddle answer: Butterfly jar");
 		map.put(154, "Riddle answer: 2 calquat kegs, ale yeast, oak roots, and 2 barley malt");
 		map.put(155, "Riddle answer: Vial, coconut milk, toadflax, and yew roots");
@@ -125,6 +126,9 @@ final class SeaChartTaskNotes
 		map.put(324, "Riddle answer: Dark bow tie");
 		map.put(325, "Riddle answer: Double eye patch");
 		map.put(326, "Riddle answer: Bucket helm (g)");
+		map.put(348, "Riddle answer: Ring mould");
+		map.put(349, "Riddle answer: Tarromin or grimy tarromin");
+		map.put(350, "Riddle answer: Bob's blue shirt or Bob's purple shirt");
 		return Collections.unmodifiableMap(map);
 	}
 
