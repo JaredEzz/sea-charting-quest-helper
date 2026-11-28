@@ -128,7 +128,7 @@ final class SeaChartTaskNotes
 		map.put(326, "Riddle answer: Bucket helm (g)");
 		map.put(348, "Riddle answer: Ring mould");
 		map.put(349, "Riddle answer: Tarromin or grimy tarromin");
-		map.put(350, "Riddle answer: Bob's blue shirt or Bob's purple shirt");
+		map.put(350, "Riddle answer: Bob's blue shirt and Bob's purple shirt");
 		return Collections.unmodifiableMap(map);
 	}
 
